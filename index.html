@@ -397,7 +397,19 @@
         .hero-ctas .btn { width: 100%; }
       }
     </style>
-  </head>
+  <!-- Google Analytics (GA4) — Sites do Rodrigo -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-YBB8CTX0ML"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-YBB8CTX0ML');
+document.addEventListener('click', function(e){
+  var a = e.target.closest('a[href*="wa.me"], a[href*="api.whatsapp.com"]');
+  if (a) { gtag('event', 'clique_whatsapp', {link_url: a.href, page_path: location.pathname}); }
+});
+</script>
+</head>
   <body>
 
     <!-- ======= Top bar ======= -->
